@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elystral AI — Coming Soon</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        background: #050816;
+        color: white;
+        min-height: 100vh;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at top left, rgba(0, 153, 255, 0.25), transparent 30%),
+          radial-gradient(circle at bottom right, rgba(139, 92, 246, 0.25), transparent 35%),
+          radial-gradient(circle at center, rgba(0, 255, 200, 0.08), transparent 40%);
+        filter: blur(40px);
+        z-index: 0;
+      }
+
+      .grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+        background-size: 40px 40px;
+        mask-image: radial-gradient(circle at center, black 40%, transparent 90%);
+        z-index: 0;
+      }
+
+      .container {
+        position: relative;
+        z-index: 1;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 24px;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 760px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(18px);
+        border-radius: 28px;
+        padding: 64px 48px;
+        text-align: center;
+        box-shadow:
+          0 0 80px rgba(0, 0, 0, 0.5),
+          inset 0 1px 1px rgba(255, 255, 255, 0.08);
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        font-size: 14px;
+        color: #cbd5e1;
+        margin-bottom: 28px;
+        letter-spacing: 0.5px;
+      }
+
+      h1 {
+        font-size: clamp(42px, 8vw, 82px);
+        font-weight: 700;
+        letter-spacing: -3px;
+        line-height: 1;
+        margin-bottom: 20px;
+      }
+
+      .gradient {
+        background: linear-gradient(90deg, #60a5fa, #22d3ee, #a78bfa);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      p {
+        color: #94a3b8;
+        font-size: 18px;
+        line-height: 1.8;
+        max-width: 620px;
+        margin: 0 auto 36px;
+      }
+
+      .email-box {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      input {
+        width: 320px;
+        max-width: 100%;
+        padding: 16px 18px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.06);
+        color: white;
+        outline: none;
+        font-size: 15px;
+      }
+
+      input::placeholder {
+        color: #94a3b8;
+      }
+
+      button {
+        padding: 16px 26px;
+        border: none;
+        border-radius: 14px;
+        background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s ease;
+        font-size: 15px;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+        opacity: 0.95;
+      }
+
+      .footer {
+        margin-top: 42px;
+        color: #64748b;
+        font-size: 14px;
+      }
+
+      @media (max-width: 640px) {
+        .card {
+          padding: 48px 24px;
+        }
+
+        p {
+          font-size: 16px;
+        }
+
+        .email-box {
+          flex-direction: column;
+        }
+
+        button {
+          width: 100%;
+        }
+
+        input {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="bg"></div>
+    <div class="grid"></div>
+
+    <div class="container">
+      <div class="card">
+        <div class="badge">AI Agents • Automation • Intelligence</div>
+
+        <h1>
+          <span class="gradient">Elystral</span><br />
+          is Coming Soon
+        </h1>
+
+        <p>
+          Building next-generation AI agents that automate workflows, think intelligently, and help
+          businesses move faster. Something powerful is on the way.
+        </p>
+
+        <div class="email-box">
+          <input type="email" placeholder="Enter your email" />
+          <button>Notify Me</button>
+        </div>
+
+        <div class="footer">© 2026 Elystral.com — AI Powered Future</div>
+      </div>
+    </div>
+  </body>
+</html>
